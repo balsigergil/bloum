@@ -11,7 +11,7 @@ const processor = postcss([
   postcssImport(),
   postcssUrl({ url: "inline", encodeType: "base64" }),
   postcssPresetEnv({ stage: 2, features: { "cascade-layers": false } }),
-  cssnano({ preset: ["default", { calc: false }] }),
+  cssnano({ disable: ["calc"] }),
 ]);
 
 const builds = [

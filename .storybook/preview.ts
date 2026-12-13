@@ -29,23 +29,6 @@ const preview: Preview = {
     docs: {
       codePanel: true,
     },
-    options: {
-      storySort: {
-        method: "alphabetical",
-        order: [
-          "Documentation",
-          [
-            "Introduction",
-            "Getting Started",
-            "Design Tokens",
-            "Utilities",
-            "Tailwind CSS",
-            "Components",
-          ],
-          "*",
-        ],
-      },
-    },
   },
   decorators: [
     withThemeByClassName<HtmlRenderer>({

@@ -27,6 +27,23 @@ const config: StorybookConfig = {
       },
     },
   ],
+  storySorts: [
+    {
+      method: "alphabetical",
+      order: [
+        "Documentation",
+        [
+          "Introduction",
+          "Getting Started",
+          "Design Tokens",
+          "Utilities",
+          "Tailwind CSS",
+          "Components",
+        ],
+        "*",
+      ],
+    },
+  ],
   framework: {
     name: getAbsolutePath("@storybook/html-vite"),
     options: {},
