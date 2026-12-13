@@ -7,6 +7,8 @@
     --bl-clr-text-subtle: var(--bl-clr-gray-400);
     --bl-clr-background: var(--bl-clr-white);
     --bl-clr-background-inverted: var(--bl-clr-gray-900);
+    /* App shell backdrop, behind the main content panel */
+    --bl-clr-canvas: var(--bl-clr-gray-100);
 
     --bl-clr-surface: var(--bl-clr-white);
     --bl-clr-surface-muted: var(--bl-clr-gray-100);
@@ -32,7 +34,7 @@
     --bl-focus-transition: 150ms;
 
     --bl-fw-bold: 700;
-    --bl-fw-medium: 600;
+    --bl-fw-medium: 500;
 
     /* Ratios of the 14px root (base.css) so they land on whole pixels. */
     --bl-fs-xs: calc(10 / 14 * 1rem); /* 10px */
@@ -108,7 +110,7 @@
     --bl-input-height: 2.25rem;
     --bl-input-padding: 0.625rem;
     --bl-input-border-color: var(--bl-border-color-strong);
-    --bl-input-border-radius: var(--bl-border-radius-md);
+    --bl-input-border-radius: var(--bl-border-radius-lg);
     --bl-input-bg: var(--bl-clr-surface);
 
     /* List items (menu, combobox options): 32px tall */
@@ -143,6 +145,7 @@
     --bl-clr-text-light-inverted: var(--bl-clr-gray-500);
     --bl-clr-text-subtle: var(--bl-clr-gray-500);
     --bl-clr-background: var(--bl-clr-gray-900);
+    --bl-clr-canvas: var(--bl-clr-gray-950);
 
     --bl-clr-surface: var(--bl-clr-gray-800);
     --bl-clr-surface-muted: var(--bl-clr-gray-800);
