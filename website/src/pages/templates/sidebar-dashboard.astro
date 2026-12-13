@@ -23,15 +23,7 @@ import Template from "../../layouts/template.astro";
               />
             </a>
           </div>
-          <div class="mx-4">
-            <div class="input-icon">
-              <span class="input-icon-addon">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </span>
-              <input type="search" class="input" placeholder="Search..." />
-            </div>
-          </div>
-          <h3 class="sidebar-group-title mt-2">Dashboard</h3>
+          <h3 class="sidebar-group-title">Dashboard</h3>
           <ul class="sidebar-nav">
             <li class="sidebar-item active">
               <a href="#" class="sidebar-link">
@@ -423,13 +415,13 @@ import Template from "../../layouts/template.astro";
                   <td><span class="tag tag-success">Active</span></td>
                   <td>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Edit user"
                     >
                       <i class="fas fa-pen"></i>
                     </button>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Delete user"
                     >
                       <i class="fas fa-trash"></i>
@@ -457,13 +449,13 @@ import Template from "../../layouts/template.astro";
                   <td><span class="tag tag-success">Active</span></td>
                   <td>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Edit user"
                     >
                       <i class="fas fa-pen"></i>
                     </button>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Delete user"
                     >
                       <i class="fas fa-trash"></i>
@@ -491,13 +483,13 @@ import Template from "../../layouts/template.astro";
                   <td><span class="tag tag-warning">Away</span></td>
                   <td>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Edit user"
                     >
                       <i class="fas fa-pen"></i>
                     </button>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Delete user"
                     >
                       <i class="fas fa-trash"></i>
@@ -525,13 +517,13 @@ import Template from "../../layouts/template.astro";
                   <td><span class="tag tag-success">Active</span></td>
                   <td>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Edit user"
                     >
                       <i class="fas fa-pen"></i>
                     </button>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Delete user"
                     >
                       <i class="fas fa-trash"></i>
@@ -559,13 +551,13 @@ import Template from "../../layouts/template.astro";
                   <td><span class="tag">Inactive</span></td>
                   <td>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Edit user"
                     >
                       <i class="fas fa-pen"></i>
                     </button>
                     <button
-                      class="btn btn-icon btn-xs btn-ghost"
+                      class="btn btn-icon btn-sm btn-ghost"
                       aria-label="Delete user"
                     >
                       <i class="fas fa-trash"></i>
@@ -862,10 +854,11 @@ import Template from "../../layouts/template.astro";
                   placeholder="Tell us about yourself..."></textarea>
               </div>
 
-              <div class="field-check">
+              <div class="field-switch">
                 <input
                   type="checkbox"
-                  class="input-check"
+                  class="switch"
+                  role="switch"
                   id="notifications"
                   name="notifications"
                   checked
