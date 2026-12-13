@@ -4,7 +4,7 @@
     --bl-btn-bg: var(--bl-clr-control-bg);
     --bl-btn-hover-bg: hsl(from var(--bl-btn-bg) h s calc(l - 4));
     --bl-btn-active-bg: hsl(from var(--bl-btn-hover-bg) h s calc(l - 4));
-    --bl-btn-border-radius: var(--bl-border-radius);
+    --bl-btn-border-radius: var(--bl-border-radius-full);
     --bl-btn-border: solid var(--bl-border-width) transparent;
     --bl-btn-height: 2.25rem;
     --bl-btn-outline-color: var(--bl-clr-primary-600);

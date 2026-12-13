@@ -20,7 +20,14 @@ const builds = [
 ];
 
 async function build({ srcDir, outDir }) {
-  const entries = await readdir(srcDir, { withFileTypes: true });
+  // A source dir may not exist yet (e.g. src/themes with no theme shipped)
+  const entries = await readdir(srcDir, { withFileTypes: true }).catch(
+    (err) => {
+      if (err.code === "ENOENT") return [];
+      throw err;
+    },
+  );
+  if (entries.length === 0) return;
   const files = entries
     .filter((entry) => entry.isFile() && entry.name.endsWith(".css"))
     .map((entry) => entry.name);
