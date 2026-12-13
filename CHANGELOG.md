@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.23.0](https://github.com/balsigergil/bloum/compare/v0.22.0...v0.23.0) (2026-12-13)
+
+### Features
+
+* **button:** make buttons fully rounded by default ([30decf6](https://github.com/balsigergil/bloum/commit/30decf6cb123499b6f5f0bbc317d126d10677432))
+* **combobox:** add a disabled state ([330377b](https://github.com/balsigergil/bloum/commit/330377b24b19bd805304c017ac8282912fafb97a))
+* **phone-input:** add phone number input with country selector ([5ccd55b](https://github.com/balsigergil/bloum/commit/5ccd55ba97449ddef21723ccbd10f779fc844fd1))
+* **sidebar:** float main content as a rounded panel over a canvas ([49228aa](https://github.com/balsigergil/bloum/commit/49228aa43c295783cff7e6b894ca7f8d88245499))
+
+### Bug Fixes
+
+* **form-field:** add top margin to help text (fix [#98](https://github.com/balsigergil/bloum/issues/98)) ([7ed9281](https://github.com/balsigergil/bloum/commit/7ed928141e45d43614ad16dadde12aff0f67262d))
+
 ## [0.22.0](https://github.com/balsigergil/bloum/compare/v0.21.0...v0.22.0) (2026-10-25)
 
 ### ⚠ BREAKING CHANGES
