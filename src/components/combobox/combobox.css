@@ -34,6 +34,15 @@
     outline: none;
   }
 
+  .bl-combobox[data-disabled] {
+    opacity: var(--bl-disabled-opacity);
+    cursor: not-allowed;
+
+    .bl-combobox-item-remove {
+      cursor: not-allowed;
+    }
+  }
+
   .bl-combobox-inner {
     display: flex;
     width: 100%;

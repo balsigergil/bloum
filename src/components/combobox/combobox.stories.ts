@@ -107,3 +107,32 @@ new Bloum.Combobox('#combobox-4');
     `;
   },
 };
+
+export const Disabled: Story = {
+  render: () => {
+    return `
+<div style="display: grid; gap: 1rem; max-width: 20rem;">
+  <select name="fruit" id="combobox-5" disabled>
+    <option value="apple">Apple</option>
+    <option value="banana" selected>Banana</option>
+    <option value="kiwi">Kiwi</option>
+  </select>
+  <select name="fruits" id="combobox-6" multiple disabled>
+    <option value="apple" selected>Apple</option>
+    <option value="banana" selected>Banana</option>
+    <option value="kiwi">Kiwi</option>
+  </select>
+  <button type="button" class="btn" id="combobox-toggle">Toggle disabled</button>
+</div>
+<script>
+new Bloum.Combobox('#combobox-5');
+new Bloum.Combobox('#combobox-6', { isSearchable: true });
+document.getElementById("combobox-toggle").addEventListener("click", () => {
+  for (const id of ["combobox-5", "combobox-6"]) {
+    const select = document.getElementById(id);
+    select.disabled = !select.disabled;
+  }
+});
+</script>`;
+  },
+};

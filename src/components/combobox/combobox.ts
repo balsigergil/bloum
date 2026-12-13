@@ -53,6 +53,9 @@ export class Combobox {
   #cleanupEvents: VoidFunction | null = null;
   #cleanupFloating: VoidFunction | null = null;
 
+  // Mirrors the `disabled` attribute of the <select> onto the component
+  #disabledObserver: MutationObserver | null = null;
+
   // Prevent dispatching change during initial sync
   #suppressChangeEvent = false;
 
@@ -84,6 +87,7 @@ export class Combobox {
 
     this.#render();
     this.#initializeEvents();
+    this.#updateDisabled();
 
     // Set the selected index
     this.#setInitialSelected();
@@ -93,6 +97,7 @@ export class Combobox {
    * Open the dropdown and focus on the search input field
    */
   open() {
+    if (this.disabled) return;
     this.#wrapper.classList.add("open");
 
     // Set up floating-ui positioning
@@ -150,6 +155,14 @@ export class Combobox {
    */
   get isOpen() {
     return this.#wrapper.classList.contains("open");
+  }
+
+  /**
+   * Whether the underlying <select> is disabled, by its own `disabled`
+   * attribute or by a disabled ancestor <fieldset>
+   */
+  get disabled() {
+    return this.#field.matches(":disabled");
   }
 
   /**
@@ -228,6 +241,7 @@ export class Combobox {
     if (this.#cleanupFloating) {
       this.#cleanupFloating();
     }
+    this.#disabledObserver?.disconnect();
     this.#wrapper.remove();
     delete this.#field.blcombobox;
   }
@@ -238,6 +252,25 @@ export class Combobox {
    sync() {
    }
    */
+
+  /**
+   * Reflect the disabled state of the <select> on the component: not
+   * focusable, not openable and its selected items can't be removed.
+   * @private
+   */
+  #updateDisabled() {
+    const disabled = this.disabled;
+    this.#wrapper.toggleAttribute("data-disabled", disabled);
+    this.#wrapper.setAttribute("aria-disabled", String(disabled));
+    // tabindex="-1" would still let a click focus it: drop the attribute
+    if (disabled) {
+      this.#wrapper.removeAttribute("tabindex");
+      this.close(false);
+      this.#wrapper.blur();
+    } else {
+      this.#wrapper.tabIndex = 0;
+    }
+  }
 
   #updateUnderlyingSelect() {
     for (let i = 0; i < this.#field.options.length; i++) {
@@ -331,6 +364,8 @@ export class Combobox {
     });
 
     this.#wrapper.addEventListener("keydown", (e: KeyboardEvent) => {
+      if (this.disabled) return;
+
       if (e.key === "Escape" || e.key === "Esc") {
         this.close();
       }
@@ -443,6 +478,12 @@ export class Combobox {
 
     this.#field.addEventListener("click", () => {
       this.#wrapper.focus();
+    });
+
+    this.#disabledObserver = new MutationObserver(() => this.#updateDisabled());
+    this.#disabledObserver.observe(this.#field, {
+      attributes: true,
+      attributeFilter: ["disabled"],
     });
   }
 
@@ -714,6 +755,7 @@ export class Combobox {
     itemRemoveButton.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
+      if (this.disabled) return;
       this.#removeItem(index);
     });
     item.append(itemText, itemRemoveButton);
@@ -721,6 +763,7 @@ export class Combobox {
     item.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
+      if (this.disabled) return;
 
       if (e.ctrlKey || e.metaKey) {
         if (!this.#activeItems.includes(index)) {
