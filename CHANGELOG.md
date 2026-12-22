@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.24.0](https://github.com/balsigergil/bloum/compare/v0.23.0...v0.24.0) (2026-12-22)
+
+### ⚠ BREAKING CHANGES
+
+* **form-field:** `.field` no longer adds a bottom margin. Space fields
+  yourself, e.g. with `mb-4` or a `space-y-*` / `gap-*` container.
+
+### Features
+
+* **card:** support collapsible cards ([6cb9da7](https://github.com/balsigergil/bloum/commit/6cb9da7fc61078cc7a9c133ef9d927f11c137fda))
+* **form-field:** remove the default bottom margin ([4d5d647](https://github.com/balsigergil/bloum/commit/4d5d647da98c3c748665fd1d32037949d049e6fe))
+
 ## [0.23.0](https://github.com/balsigergil/bloum/compare/v0.22.0...v0.23.0) (2026-12-13)
 
 ### Features
