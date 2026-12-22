@@ -796,6 +796,7 @@ import Template from "../../layouts/template.astro";
           <div class="modal-body">
             <form id="user-form">
               <div
+                class="mb-4"
                 style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;"
               >
                 <div class="field">
@@ -822,7 +823,7 @@ import Template from "../../layouts/template.astro";
                 </div>
               </div>
 
-              <div class="field">
+              <div class="field mb-4">
                 <label for="user-email" class="label">Email Address</label>
                 <input
                   type="email"
@@ -834,7 +835,7 @@ import Template from "../../layouts/template.astro";
                 />
               </div>
 
-              <div class="field">
+              <div class="field mb-4">
                 <label for="user-role" class="label">Role</label>
                 <select id="user-role" name="role" class="input" required>
                   <option value="">Select a role</option>
@@ -844,7 +845,7 @@ import Template from "../../layouts/template.astro";
                 </select>
               </div>
 
-              <div class="field">
+              <div class="field mb-4">
                 <label for="user-bio" class="label">Bio</label>
                 <textarea
                   id="user-bio"

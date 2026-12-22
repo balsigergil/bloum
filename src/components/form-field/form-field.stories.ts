@@ -66,7 +66,7 @@ export const WithAdapativeHelpText: Story = {
   render: () => {
     return `
       <div class="max-w-md">
-        <div class="field field-success">
+        <div class="field field-success mb-4">
           <label for="email2" class="label">Email</label>
           <input type="email" id="email2" class="input" value="user@example.com">
           <p class="field-text">This is a valid email</p>

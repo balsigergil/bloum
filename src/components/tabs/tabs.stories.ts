@@ -41,7 +41,7 @@ const meta: Meta<TabsArgs> = {
     </div>
     <div class="modal-body">
       <form>
-        <div class="field">
+        <div class="field mb-4">
           <label for="email" class="label">Email</label>
           <input type="email" id="email" name="email" class="input" placeholder="Enter your email" required>
         </div>

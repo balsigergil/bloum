@@ -145,7 +145,7 @@ export const BasicModal: StoryObj = {
     </div>
     <div class="modal-body">
       <form>
-        <div class="field">
+        <div class="field mb-4">
           <label for="email" class="label">Email</label>
           <input type="email" id="email" name="email" class="input" placeholder="Enter your email" required>
         </div>
@@ -348,7 +348,7 @@ export const ModalWithForm: StoryObj = {
     </div>
     <div class="modal-body">
       <form id="user-form">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+        <div class="mb-4" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
           <div class="field">
             <label for="first-name" class="label">First Name</label>
             <input type="text" id="first-name" name="firstName" class="input" placeholder="John" required>
@@ -359,12 +359,12 @@ export const ModalWithForm: StoryObj = {
           </div>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-email" class="label">Email Address</label>
           <input type="email" id="user-email" name="email" class="input" placeholder="john.doe@example.com" required>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-role" class="label">Role</label>
           <select id="user-role" name="role" class="input" required>
             <option value="">Select a role</option>
@@ -374,7 +374,7 @@ export const ModalWithForm: StoryObj = {
           </select>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-bio" class="label">Bio</label>
           <textarea id="user-bio" name="bio" class="input" rows="3" placeholder="Tell us about yourself..."></textarea>
         </div>

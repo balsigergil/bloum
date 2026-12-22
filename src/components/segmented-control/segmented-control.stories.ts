@@ -206,7 +206,7 @@ export const InForm: Story = {
   render: () =>
     withInit(`
 <form onsubmit="event.preventDefault(); alert('Notifications: ' + new FormData(event.target).get('notifications'));">
-  <div class="field">
+  <div class="field mb-4">
     <label class="label" for="notifications">Notifications</label>
     <select id="notifications" name="notifications" data-segmented-control>
       <option value="all">All</option>

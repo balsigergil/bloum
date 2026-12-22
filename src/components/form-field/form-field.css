@@ -12,10 +12,6 @@
     align-self: flex-start;
   }
 
-  .field:not(:last-child) {
-    margin-bottom: 1rem;
-  }
-
   .field-text,
   .field-text-help,
   .field-text-danger,

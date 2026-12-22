@@ -328,17 +328,17 @@ export const DrawerWithForm: StoryObj = {
     </div>
     <div class="drawer-body">
       <form id="settings-form">
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-name" class="label">Display Name</label>
           <input type="text" id="user-name" name="displayName" class="input" placeholder="Enter your name" value="John Doe">
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-email" class="label">Email</label>
           <input type="email" id="user-email" name="email" class="input" placeholder="Enter your email" value="john@example.com">
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-timezone" class="label">Timezone</label>
           <select id="user-timezone" name="timezone" class="input">
             <option value="UTC">UTC</option>
@@ -349,19 +349,19 @@ export const DrawerWithForm: StoryObj = {
           </select>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <label for="user-bio" class="label">Bio</label>
           <textarea id="user-bio" name="bio" class="input" rows="3" placeholder="Tell us about yourself...">Frontend developer with a passion for creating beautiful user experiences.</textarea>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <div class="field">
             <input type="checkbox" class="input-check" id="notifications" name="notifications" checked>
             <label class="label" for="notifications">Email notifications</label>
           </div>
         </div>
 
-        <div class="field">
+        <div class="field mb-4">
           <div class="field">
             <input type="checkbox" class="input-check" id="marketing" name="marketing">
             <label class="label" for="marketing">Marketing emails</label>
