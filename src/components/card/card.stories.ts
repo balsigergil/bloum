@@ -68,6 +68,59 @@ export const CardOnlyHeader: Story = {
   },
 };
 
+export const CollapsibleCard: Story = {
+  render: () => {
+    return `
+      <div class="max-w-lg space-y-4">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-actions">
+              <button type="button" class="btn btn-sm btn-icon btn-ghost" data-collapse="#card-collapse-1" aria-expanded="true" aria-controls="card-collapse-1" aria-label="Toggle Billing details">
+                <i class="fas fa-chevron-down"></i>
+              </button>
+            </div>
+            <h3 class="card-title">
+              <button type="button" data-collapse="#card-collapse-1" aria-expanded="true" aria-controls="card-collapse-1">Billing details</button>
+            </h3>
+            <div class="card-description">Expanded by default.</div>
+          </div>
+          <div class="collapsible show" id="card-collapse-1">
+            <div class="card-body">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. At corporis culpa cumque ea ex exercitationem neque nulla perferendis porro rerum totam, veniam voluptates voluptatibus.
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-primary">Save</button>
+              <button class="btn btn-outline">Cancel</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-actions">
+              <button type="button" class="btn btn-sm btn-icon btn-ghost" data-collapse="#card-collapse-2" aria-expanded="false" aria-controls="card-collapse-2" aria-label="Toggle Advanced settings">
+                <i class="fas fa-chevron-down"></i>
+              </button>
+            </div>
+            <h3 class="card-title">
+              <button type="button" data-collapse="#card-collapse-2" aria-expanded="false" aria-controls="card-collapse-2">Advanced settings</button>
+            </h3>
+            <div class="card-description">Collapsed by default.</div>
+          </div>
+          <div class="collapsible" id="card-collapse-2">
+            <div class="card-body">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. At corporis culpa cumque ea ex exercitationem neque nulla perferendis porro rerum totam, veniam voluptates voluptatibus.
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-primary">Save</button>
+              <button class="btn btn-outline">Cancel</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  },
+};
+
 export const CardWithImage: Story = {
   render: () => {
     return `

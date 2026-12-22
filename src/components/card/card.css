@@ -43,6 +43,39 @@
     padding-bottom: var(--bl-card-padding);
   }
 
+  /* Collapsible card: the header closes the card while the content is hidden */
+  .card-header:has(+ .collapsible) {
+    transition: padding-bottom var(--bl-transition) ease-out;
+  }
+
+  .card-header:has(+ .collapsible:not(.show)) {
+    padding-bottom: var(--bl-card-padding);
+  }
+
+  .card-title > button[data-collapse] {
+    padding: 0;
+    border: 0;
+    border-radius: var(--bl-border-radius);
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--bl-focus-color);
+      outline-offset: 2px;
+    }
+  }
+
+  .card-actions .btn-icon[data-collapse] > * {
+    transition: transform var(--bl-transition) ease-out;
+  }
+
+  .card-actions .btn-icon[data-collapse][aria-expanded="true"] > * {
+    transform: rotate(180deg);
+  }
+
   .card-title {
     color: var(--bl-card-title-color);
     font-weight: var(--bl-card-title-fw);
@@ -81,12 +114,15 @@
     border-bottom-right-radius: var(--bl-card-border-radius);
   }
 
-  .card-header + .card-footer {
+  .card-header + .card-footer,
+  .card-header + .collapsible > .card-footer:first-child {
     margin-top: var(--bl-card-padding);
   }
 
   .card > .table,
-  .card > .table-responsive {
+  .card > .table-responsive,
+  .card > .collapsible > .table,
+  .card > .collapsible > .table-responsive {
     margin-top: calc(var(--bl-card-padding) / 2);
   }
 
