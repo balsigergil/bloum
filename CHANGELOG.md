@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.24.1](https://github.com/balsigergil/bloum/compare/v0.24.0...v0.24.1) (2026-12-31)
+
+### Bug Fixes
+
+* **menu:** align menu item text to the start ([8e84344](https://github.com/balsigergil/bloum/commit/8e8434497382d9754b934c4a7419dc01ffb94335))
+
 ## [0.24.0](https://github.com/balsigergil/bloum/compare/v0.23.0...v0.24.0) (2026-12-22)
 
 ### ⚠ BREAKING CHANGES
